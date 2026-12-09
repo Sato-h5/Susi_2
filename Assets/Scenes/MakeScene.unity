@@ -8232,7 +8232,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 2430504935551902282, guid: 628affb238962ab48be31015f47d7197, type: 3}
       propertyPath: attack
-      value: 20
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5937221164659516998, guid: 628affb238962ab48be31015f47d7197, type: 3}
       propertyPath: m_Name
@@ -8489,6 +8489,10 @@ PrefabInstance:
     - target: {fileID: 811452032658035876, guid: 628affb238962ab48be31015f47d7197, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 2430504935551902282, guid: 628affb238962ab48be31015f47d7197, type: 3}
+      propertyPath: weight
+      value: 4
       objectReference: {fileID: 0}
     - target: {fileID: 5937221164659516998, guid: 628affb238962ab48be31015f47d7197, type: 3}
       propertyPath: m_Name
@@ -13512,11 +13516,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: attack
-      value: 15
+      value: 10
       objectReference: {fileID: 0}
     - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: weight
-      value: 2
+      value: 1
       objectReference: {fileID: 0}
     - target: {fileID: 5646261575135538980, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: m_Name
