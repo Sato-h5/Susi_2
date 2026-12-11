@@ -6753,14 +6753,14 @@ Transform:
   - {fileID: 1424194465}
   - {fileID: 2024186194}
   - {fileID: 441722691}
+  - {fileID: 1243092173}
+  - {fileID: 1885515987}
   - {fileID: 57943144}
   - {fileID: 606619371}
   - {fileID: 1922521399}
   - {fileID: 2009789061}
   - {fileID: 512833971}
   - {fileID: 1442223544}
-  - {fileID: 1243092173}
-  - {fileID: 1885515987}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1151064433
@@ -9121,6 +9121,10 @@ PrefabInstance:
     - target: {fileID: 5178854924348909866, guid: d8eb7fd8c75f0d64b8d029eedb60b34c, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 8882488854566043665, guid: d8eb7fd8c75f0d64b8d029eedb60b34c, type: 3}
+      propertyPath: durability
+      value: 30
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -13484,6 +13488,14 @@ PrefabInstance:
     - target: {fileID: 2007957773832234188, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 3558846815024942313, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
+      propertyPath: attack
+      value: 13
+      objectReference: {fileID: 0}
+    - target: {fileID: 3558846815024942313, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
+      propertyPath: durability
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 6314604567195339843, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
       propertyPath: m_Name
