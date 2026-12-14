@@ -2560,6 +2560,18 @@ PrefabInstance:
       propertyPath: m_Name
       value: 'L '
       objectReference: {fileID: 0}
+    - target: {fileID: 5890767041961159294, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
+      propertyPath: attack
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 5890767041961159294, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
+      propertyPath: weight
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 5890767041961159294, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
+      propertyPath: durability
+      value: 35
+      objectReference: {fileID: 0}
     - target: {fileID: 8300079633758472480, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
       propertyPath: m_LocalPosition.x
       value: -6.36
@@ -9135,8 +9147,16 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 8882488854566043665, guid: d8eb7fd8c75f0d64b8d029eedb60b34c, type: 3}
+      propertyPath: attack
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8882488854566043665, guid: d8eb7fd8c75f0d64b8d029eedb60b34c, type: 3}
+      propertyPath: weight
+      value: 0.8
+      objectReference: {fileID: 0}
+    - target: {fileID: 8882488854566043665, guid: d8eb7fd8c75f0d64b8d029eedb60b34c, type: 3}
       propertyPath: durability
-      value: 30
+      value: 25
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -11814,16 +11834,28 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
+      propertyPath: price
+      value: 250
+      objectReference: {fileID: 0}
+    - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: attack
-      value: 12
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: weight
-      value: 1
+      value: 1.2
+      objectReference: {fileID: 0}
+    - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
+      propertyPath: freshness
+      value: 35
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: durability
-      value: 25
+      value: 35
+      objectReference: {fileID: 0}
+    - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
+      propertyPath: freshnessDecay
+      value: 0.8
       objectReference: {fileID: 0}
     - target: {fileID: 6314604567195339843, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: m_Name
