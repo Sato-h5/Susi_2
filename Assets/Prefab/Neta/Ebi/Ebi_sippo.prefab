@@ -338,10 +338,14 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Neta
   hoverScale: 1.15
   canRotate: 1
-  weight: 1
-  price: 100
   model: {fileID: 4365597376040144261}
   pivotMarker: {fileID: 7842515416564457671}
+  price: 120
+  weight: 0.8
+  attack: 8
+  durability: 25
+  freshness: 30
+  freshnessDecay: 1.2
 --- !u!1 &5982657062319011082
 GameObject:
   m_ObjectHideFlags: 0
