@@ -1474,6 +1474,10 @@ PrefabInstance:
       value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
+      propertyPath: price
+      value: 170
+      objectReference: {fileID: 0}
+    - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: durability
       value: 25
       objectReference: {fileID: 0}
@@ -1951,7 +1955,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7241558909973520904, guid: fbec8697424aa9542afbe391366e4397, type: 3}
       propertyPath: price
-      value: 110
+      value: 100
       objectReference: {fileID: 0}
     - target: {fileID: 7241558909973520904, guid: fbec8697424aa9542afbe391366e4397, type: 3}
       propertyPath: attack
@@ -2833,6 +2837,10 @@ PrefabInstance:
     - target: {fileID: 5887996221595902729, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
       propertyPath: m_Name
       value: 'L '
+      objectReference: {fileID: 0}
+    - target: {fileID: 5890767041961159294, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
+      propertyPath: price
+      value: 225
       objectReference: {fileID: 0}
     - target: {fileID: 5890767041961159294, guid: 85a77348be19c44458c5f45e169a0850, type: 3}
       propertyPath: attack
@@ -6601,7 +6609,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 5785990612134367778, guid: 4bb6283373873ea42be9785a30b55e59, type: 3}
       propertyPath: price
-      value: 220
+      value: 260
+      objectReference: {fileID: 0}
+    - target: {fileID: 5785990612134367778, guid: 4bb6283373873ea42be9785a30b55e59, type: 3}
+      propertyPath: durability
+      value: 40
       objectReference: {fileID: 0}
     - target: {fileID: 6400038697341323991, guid: 4bb6283373873ea42be9785a30b55e59, type: 3}
       propertyPath: m_Name
@@ -7143,6 +7155,14 @@ PrefabInstance:
     - target: {fileID: 860783168791150421, guid: d2a482360db3a4b4094fbf8a9ca93293, type: 3}
       propertyPath: m_Name
       value: Ika_atama
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597881521071948497, guid: d2a482360db3a4b4094fbf8a9ca93293, type: 3}
+      propertyPath: price
+      value: 180
+      objectReference: {fileID: 0}
+    - target: {fileID: 2597881521071948497, guid: d2a482360db3a4b4094fbf8a9ca93293, type: 3}
+      propertyPath: weight
+      value: 1.6
       objectReference: {fileID: 0}
     - target: {fileID: 8196707710205697734, guid: d2a482360db3a4b4094fbf8a9ca93293, type: 3}
       propertyPath: m_LocalScale.x
@@ -10104,6 +10124,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Anago
       objectReference: {fileID: 0}
+    - target: {fileID: 9149809537657155031, guid: b97dde36b8638e245a0a33fc66b1969d, type: 3}
+      propertyPath: price
+      value: 150
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -11706,7 +11730,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 5849278606503426594, guid: d02e567b91932ef43bf0b4ff255ef521, type: 3}
       propertyPath: price
-      value: 130
+      value: 120
       objectReference: {fileID: 0}
     - target: {fileID: 5849278606503426594, guid: d02e567b91932ef43bf0b4ff255ef521, type: 3}
       propertyPath: weight
@@ -13351,7 +13375,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: price
-      value: 250
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fe804101cdf90754688f11d88b017062, type: 3}
       propertyPath: attack
@@ -13525,6 +13549,14 @@ PrefabInstance:
     - target: {fileID: 1508777948354588236, guid: 773242862a17f4d4fafcf50b1911c49e, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: -90
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852110798809361988, guid: 773242862a17f4d4fafcf50b1911c49e, type: 3}
+      propertyPath: price
+      value: 200
+      objectReference: {fileID: 0}
+    - target: {fileID: 6852110798809361988, guid: 773242862a17f4d4fafcf50b1911c49e, type: 3}
+      propertyPath: attack
+      value: 12
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
@@ -15368,7 +15400,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
       propertyPath: price
-      value: 250
+      value: 200
       objectReference: {fileID: 0}
     - target: {fileID: 3558846815024942313, guid: fd7c0b7edefe8da499ca4ea4b11d3b03, type: 3}
       propertyPath: attack
@@ -15446,6 +15478,10 @@ PrefabInstance:
     - target: {fileID: 3037661627553509884, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
+      propertyPath: price
+      value: 150
       objectReference: {fileID: 0}
     - target: {fileID: 5401622827412791385, guid: 232db270dec358b40b6dc38135177473, type: 3}
       propertyPath: attack
